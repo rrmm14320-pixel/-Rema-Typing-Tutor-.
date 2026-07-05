@@ -1,0 +1,287 @@
+{
+    "levels": [
+        {
+            "lang": "ar",
+            "name": "1- حروف الارتكاز العربية",
+            "type": "char",
+            "items": [
+                "ك",
+                "م",
+                "ن",
+                "ت",
+                "ا",
+                "ل",
+                "ب",
+                "ي",
+                "س"
+            ]
+        },
+        {
+            "lang": "ar",
+            "name": "2- حروف الصف العلوي عربي",
+            "type": "char",
+            "items": [
+                "ج",
+                "ح",
+                "خ",
+                "هـ",
+                "ع",
+                "غ",
+                "ف",
+                "ق",
+                "ث",
+                "ص",
+                "ض"
+            ]
+        },
+        {
+            "lang": "ar",
+            "name": "3- حروف الصف السفلي عربي",
+            "type": "char",
+            "items": [
+                "د",
+                "ذ",
+                "ر",
+                "ز",
+                "ط",
+                "ظ",
+                "و",
+                "ة",
+                "ى",
+                "ئ",
+                "ء",
+                "ؤ"
+            ]
+        },
+        {
+            "lang": "ar",
+            "name": "4- كلمات ثلاثية شائعة",
+            "type": "word",
+            "items": [
+                "أكل",
+                "شرب",
+                "ذهب",
+                "خرج",
+                "دخل",
+                "درس",
+                "كتب"
+            ]
+        },
+        {
+            "lang": "ar",
+            "name": "5- كلمات متوسطة الطول",
+            "type": "word",
+            "items": [
+                "مدرسة",
+                "كمبيوتر",
+                "برمجة",
+                "تقنية",
+                "مستقبل",
+                "إبداع"
+            ]
+        },
+        {
+            "lang": "ar",
+            "name": "6- جمل قصيرة مفيدة",
+            "type": "sentence",
+            "items": [
+                "العلم نور",
+                "الوقت من ذهب",
+                "الصدق منجاة",
+                "العمل عبادة"
+            ]
+        },
+        {
+            "lang": "ar",
+            "name": "7- تحدي الجمل الطويلة",
+            "type": "sentence",
+            "items": [
+                "أنا أتعلم البرمجة بلغة بايثون",
+                "المثابرة هي سر النجاح العظيم",
+                "القراءة تفتح آفاق العقل"
+            ]
+        },
+        {
+            "lang": "en",
+            "name": "8- English Home Row (ASDF JKL)",
+            "type": "char",
+            "items": [
+                "a",
+                "s",
+                "d",
+                "f",
+                "j",
+                "k",
+                "l"
+            ]
+        },
+        {
+            "lang": "en",
+            "name": "9- English Top Row Letters",
+            "type": "char",
+            "items": [
+                "q",
+                "w",
+                "e",
+                "r",
+                "t",
+                "y",
+                "u",
+                "i",
+                "o",
+                "p"
+            ]
+        },
+        {
+            "lang": "en",
+            "name": "10- English Bottom Row Letters",
+            "type": "char",
+            "items": [
+                "z",
+                "x",
+                "c",
+                "v",
+                "b",
+                "n",
+                "m"
+            ]
+        },
+        {
+            "lang": "en",
+            "name": "11- Common English Words",
+            "type": "word",
+            "items": [
+                "the",
+                "quick",
+                "brown",
+                "fox",
+                "jumps",
+                "over",
+                "lazy",
+                "dog"
+            ]
+        },
+        {
+            "lang": "en",
+            "name": "12- Programming Keywords",
+            "type": "word",
+            "items": [
+                "print",
+                "import",
+                "while",
+                "class",
+                "return",
+                "define",
+                "global"
+            ]
+        },
+        {
+            "lang": "en",
+            "name": "13- Short English Sentences",
+            "type": "sentence",
+            "items": [
+                "Hello world",
+                "I love coding",
+                "Python is easy",
+                "Never give up"
+            ]
+        },
+        {
+            "lang": "en",
+            "name": "14- English Typing Master",
+            "type": "sentence",
+            "items": [
+                "Practice is the key to success",
+                "Keep moving forward everyday"
+            ]
+        },
+        {
+            "lang": "en",
+            "name": "15- Basic Numbers",
+            "type": "char",
+            "items": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8",
+                "9",
+                "0"
+            ]
+        },
+        {
+            "lang": "en",
+            "name": "16- Coding Brackets",
+            "type": "char",
+            "items": [
+                "(",
+                ")",
+                "[",
+                "]",
+                "{",
+                "}",
+                "<",
+                ">"
+            ]
+        },
+        {
+            "lang": "en",
+            "name": "17- Mathematical Symbols",
+            "type": "char",
+            "items": [
+                "+",
+                "-",
+                "*",
+                "/",
+                "%",
+                "=",
+                "&"
+            ]
+        },
+        {
+            "lang": "en",
+            "name": "18- Punctuation Marks",
+            "type": "char",
+            "items": [
+                ".",
+                ",",
+                ";",
+                ":",
+                "'",
+                "\"",
+                "?",
+                "!"
+            ]
+        },
+        {
+            "lang": "en",
+            "name": "19- Advanced Symbols",
+            "type": "char",
+            "items": [
+                "@",
+                "#",
+                "$",
+                "^",
+                "_",
+                "|",
+                "\\",
+                "~",
+                "`"
+            ]
+        },
+        {
+            "lang": "en",
+            "name": "20- Mega Challenge (Mixed)",
+            "type": "word",
+            "items": [
+                "#Code2026!",
+                "print('Done')",
+                "x=100;",
+                "Level_Up!"
+            ]
+        }
+    ]
+}
